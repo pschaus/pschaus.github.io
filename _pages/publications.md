@@ -219,16 +219,17 @@ title: Publications
   });
 
   // --- Publication Metrics & Interactive Filtering ---
+  // Official rankings verified against ICORE 2026 (portal.core.edu.au)
   var CORE_RANKS = {
     'AAAI': 'A*',
     'IJCAI': 'A*',
-    'ECML-PKDD': 'A*',
     'SIGCOMM': 'A*',
     'INFOCOM': 'A*',
     'CP': 'A',
-    'CPAIOR': 'A',
-    'DS': 'A',
-    'IDA': 'A',
+    'ECML-PKDD': 'A',
+    'CPAIOR': 'B',
+    'DS': 'B',
+    'IDA': 'B',
     'ICTAI': 'B',
     'SAFECOMP': 'B',
     'SoCS': 'B',
@@ -407,7 +408,7 @@ title: Publications
             '<button type="button" class="pub-core-chip" data-core-filter="B">' + coreBadgeHtml('B') + ' <span>' + coreCounts['B'] + '</span></button>' +
             '<button type="button" class="pub-core-chip" data-core-filter="other"><span class="pub-core-badge pub-core-other">Other</span> <span>' + coreCounts['other'] + '</span></button>' +
           '</div>' +
-          '<div class="pub-kpi-sub">Conferences ranked per <a href="https://portal.core.edu.au/conf-ranks/" target="_blank" rel="noopener">CORE</a> (A* = flagship, A = top-tier).</div>' +
+          '<div class="pub-kpi-sub">Official <a href="https://portal.core.edu.au/conf-ranks/" target="_blank" rel="noopener">ICORE 2026</a> conference rankings.</div>' +
         '</div>' +
       '</div>' +
       '<div class="pub-venues-section">' +

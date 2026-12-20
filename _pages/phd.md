@@ -22,6 +22,7 @@ Post-docs
 <ul>
    <li> Roger Kameugne (PhD), MDD optimization / Scheduling</li>
    <li> Harold Kiossou (PhD), Optimal Decision Trees</li>
+   <li> Steven Gay (PhD, 2014-2015), CP Scheduling for steel production and Software Defined Networks</li>
 </ul>
 
 Visiting Researchers

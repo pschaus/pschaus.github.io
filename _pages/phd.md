@@ -10,7 +10,6 @@ Current Members:
 
 PhD students
 <ol>
-   <li> Harold Kiossou (PhD student), start in Nov 2019, Optimal Decision Trees (co-supervision with Siegfried Nijssen)</li>
    <li> Alice Burlat (PhD student), start in Sept 2022, Optimization for the placement of monitors in computer networks (co-supervision Cristel Pelsser)</li>
    <li> Emma Legrand (PhD student), start in Sept 2023, Discrete Optimization with Decision Diagrams (co-supervision Daniele Catanzaro)</li>
    <li> Amaury Guichard (PhD student), start in Sept 2024, Decision Diagrams for CP (co-supervision Hélène Verhaeghe) </li>
@@ -53,6 +52,7 @@ generic solver, Improved bounding techniques, and fast discovery of good feasibl
 for Probabilistic Inference</a> (co-supervision with Siegfried Nijssen)</li>
    <li> Augustin Delecluse, Sep 2021 - Jun 2025, <a href="assets/thesis/2025-delecluse.pdf"> Sequence Variables and Search
 Heuristics for Vehicle Routing Problems in Constraint Programming</a></li>
+   <li> Harold Kiossou, Nov 2019 - Dec 2026, <a href="assets/thesis/2026-kiossou.pdf"> Anytime Algorithms for Exact Decision Trees</a> (co-supervision with Siegfried Nijssen)</li>
 </ol>
 
 <!--

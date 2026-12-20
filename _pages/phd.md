@@ -28,6 +28,7 @@ Visiting Researchers
 <ul>
    <li> Jiaxin Zhang (PhD student from Tianjin University in China, 2025-2026), MDD optimization for Assembly Lines Balancing</li>
    <li> Margaux Schmied (January 2024 and January 2025)</li>
+   <li> Panteleimon Iosif (January 2026)</li>
 </ul>
 
 

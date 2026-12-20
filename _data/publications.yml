@@ -50,6 +50,20 @@
       link: "assets/publi/arxiv2026_cp_or_dp.pdf"
       code: "https://github.com/DDOLIB-CETIC-UCL/DDOLib"
 
+- year: 2027
+  papers:
+    - title: "A Scalable Filtering Algorithm for the Robust Cumulative Constraint"
+      authors: "Roger Kameugne, Pierre Schaus"
+      type: "conference"
+      venue: "41st AAAI Conference on Artificial Intelligence (AAAI 2027)"
+      venue_short: "AAAI 2027"
+      location: "Montréal, Canada"
+      publisher: "AAAI Press"
+      note: "Accepted"
+      bib_key: "kameugne2027robust"
+      link: "assets/publi/aaai2027_robust_cumulative.pdf"
+      code: "https://github.com/kameugne/RobustCumulative-AAAI2027"
+
 - year: 2026
   papers:
     - title: "On the Equivalence of Disjunctive and Cumulative Models for Identical Parallel Machine Scheduling"

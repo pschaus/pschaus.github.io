@@ -21,6 +21,7 @@ PhD students
 Post-docs
 <ul>
    <li> Roger Kameugne (PhD), MDD optimization / Scheduling</li>
+   <li> Harold Kiossou (PhD), Optimal Decision Trees</li>
 </ul>
 
 Visiting Researcheer

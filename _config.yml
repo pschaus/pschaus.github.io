@@ -28,3 +28,8 @@ collections:
 
 # Other settings
 future: true # Publish posts with future dates
+exclude:
+  - AGENTS.md
+  - Gemfile
+  - Gemfile.lock
+  - serve.sh

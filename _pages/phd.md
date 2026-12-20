@@ -26,7 +26,7 @@ Post-docs
 
 Visiting Researcheer
 <ul>
-   <li> Jiaxin Zhang (PhD student from Tianjin University in China), MDD optimization for Assembly Lines Balancing</li>
+   <li> Jiaxin Zhang (PhD student from Tianjin University in China, 2025-2026), MDD optimization for Assembly Lines Balancing</li>
 </ul>
 
 

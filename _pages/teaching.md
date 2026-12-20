@@ -29,9 +29,10 @@ Current
       <li> <a href="https://www.edx.org/course/constraint-programming">EdX MOOC</a></li>
     </ul>
 
-<li><a href="hhttps://uclouvain.be/cours-2022-linfo2266">LINFO2266</a> Advanced Algorithms for Optimization (since 2014)</li>
+<li><a href="https://uclouvain.be/cours-2022-linfo2266">LINFO2266</a> Advanced Algorithms for Optimization (since 2014)</li>
     <ul>
-      <li> <a href="https://linfo2266.readthedocs.io/en/latest/">Webpage</a></li>
+      <li> <a href="https://pschaus.github.io/linfo2266/">Webpage</a></li>
+      <li>Book: <a href="https://pschaus.github.io/linfo2266/_static/advanced_algo_opti_book.pdf">Advanced Algorithms for Optimization</a></li>
       <li>Projects Source Code: <a href="https://github.com/pschaus/linfo2266-students">Github</a></li>
     </ul>
 </ul>

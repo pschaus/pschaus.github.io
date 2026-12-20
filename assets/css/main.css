@@ -37,6 +37,22 @@ img {
 }
 
 /* Publications page */
+.pub-profile-github,
+.pub-profile-orcid {
+  color: #24292f;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  transition: opacity 0.15s ease;
+}
+
+.pub-profile-github:hover,
+.pub-profile-orcid:hover {
+  color: #24292f;
+  opacity: 0.75;
+}
+
 .pub-year-heading {
   border-bottom: 1px solid #dee2e6;
   padding-bottom: 0.25rem;

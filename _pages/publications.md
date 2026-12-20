@@ -4,12 +4,25 @@ title: Publications
 ---
 
 <div class="pub-header d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3">
-  <div class="d-flex align-items-center gap-3">
+  <div class="d-flex flex-wrap align-items-center gap-3">
     <a href="https://scholar.google.be/citations?user=5sYmY3EAAAAJ" target="_blank" rel="noopener">
       <img src="img/scholar.gif" alt="Google Scholar" width="120">
     </a>
     <a href="https://dblp.org/pers/hd/s/Schaus:Pierre" target="_blank" rel="noopener">
       <img src="img/dblp.png" alt="DBLP" width="120">
+    </a>
+    <a href="https://github.com/pschaus" target="_blank" rel="noopener" class="pub-profile-github d-inline-flex align-items-center gap-2 text-decoration-none" title="GitHub">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+      </svg>
+      <span>GitHub</span>
+    </a>
+    <a href="https://orcid.org/0000-0002-3153-8941" target="_blank" rel="noopener" class="pub-profile-orcid d-inline-flex align-items-center gap-2 text-decoration-none" title="ORCID">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 256 256" aria-hidden="true">
+        <path fill="#A6CE39" d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z"/>
+        <path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/>
+      </svg>
+      <span>ORCID</span>
     </a>
   </div>
   <div class="pub-filters btn-group btn-group-sm" role="group" aria-label="Filter publications by type">

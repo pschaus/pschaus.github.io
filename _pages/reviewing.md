@@ -40,13 +40,15 @@ Chair and Organization:
 
 PC Member:
 <ul>
-   <li> PC member of AAAI 2024, 2021, 2020, 2019, 2018, 2017, 2016, 2015 </li>
-   <li> PC member of CPAIOR 2026, CPAIOR 2025, CPAIOR 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2014 </li>
-   <li> PC member of CP 2026, 2025, CP 2024, 2023, 2022 (senior), 2021 (senior), 2020, 2019, 2018, 2017 (senior), 2016, 2015, 2014, 2013 </li>
-   <li> PC member, ECML-PKDD, 2021, 2020, 2019, 2018 </li>
-   <li> PC member, IJCAI, 2021, 2020, 2019, 2018, 2017 (senior), 2016 </li>
-   <li> PC member, JFPC, 2018, 2013, 2012, 2011, 2009 </li>
-   <li> PC member, ICTAI 2015</li>
+   <li> PC member of CPAIOR: 2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2014 </li>
+   <li> PC member of CP: 2026, 2025, 2024, 2023, 2022 (senior), 2021 (senior), 2020, 2019, 2018, 2017 (senior), 2016, 2015, 2014, 2013 </li>
+   <li> PC member of ICAPS: 2027 </li>
+   <li> PC member of IDA: 2027 </li>
+   <li> PC member of AAAI: 2024, 2021, 2020, 2019, 2018, 2017, 2016, 2015 </li>
+   <li> PC member of ECML-PKDD: 2021, 2020, 2019, 2018 </li>
+   <li> PC member of IJCAI: 2021, 2020, 2019, 2018, 2017 (senior), 2016 </li>
+   <li> PC member of JFPC: 2018, 2013, 2012, 2011, 2009 </li>
+   <li> PC member of ICTAI: 2015 </li>
 </ul>
 
 I also review regularly papers for journal such as Constraints, INFORMS, Artificial Intelligence Journal, etc.
@@ -54,6 +56,7 @@ I also review regularly papers for journal such as Constraints, INFORMS, Artific
 <h3>PhD Thesis Jury</h3>
 
 <ul>
+   <li>Frej Knutar Lewander (Uppsala University, Sweden), Functional Dependencies in Model-Based Local Search: Model Specialisation for Constraint-Based Local Search and Large Neighbourhood Search, 2027 (opponent)</li>
    <li>Margaux Schmied (Université Côte d'Azur, France), <a href="https://webusers.i3s.unice.fr/~schmied/#publications">Global Constraints of Cardinality and Costs</a>, 2026</li>
    <li>Steve Malalel (Université Côte d'Azur, France), <a href="TODO">Filtering algorithms for stochastic and multi-objective constraints</a>, 2025</li>
    <li>Julien Rouzot (Toulouse, INSA, France), <a href="https://theses.fr/s351232">Optimisation combinatoire et programmation par contraintes pour les missions spatiales : transferts de données, observations scientifiques et ordonnancement des opérations</a>, 2025</li>

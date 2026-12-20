@@ -180,3 +180,304 @@ a.pub-title:hover {
   overflow-x: auto;
   color: #212529;
 }
+
+/* Publication metrics & charts */
+.pub-metrics {
+  background-color: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 0.45rem;
+  padding: 1rem 1.1rem;
+  margin-bottom: 1.25rem;
+}
+
+.pub-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.pub-kpi-card {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 0.35rem;
+  padding: 0.6rem 0.75rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.pub-kpi-card.is-clickable {
+  cursor: pointer;
+}
+
+.pub-kpi-card.is-clickable:hover,
+.pub-kpi-card.active {
+  border-color: #0b5ed7;
+  background-color: #f0f6ff;
+}
+
+.pub-kpi-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #6c757d;
+  font-weight: 600;
+}
+
+.pub-kpi-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1a3b5d;
+  line-height: 1.25;
+  margin: 0.1rem 0;
+}
+
+.pub-kpi-sub {
+  font-size: 0.76rem;
+  color: #5c636a;
+}
+
+.pub-kpi-sub a {
+  color: #0b5ed7;
+  text-decoration: none;
+}
+
+.pub-kpi-sub a:hover {
+  text-decoration: underline;
+}
+
+.pub-charts-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #eceff2;
+}
+
+@media (max-width: 768px) {
+  .pub-charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pub-panel-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 0.45rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pub-year-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 92px;
+  padding-top: 0.35rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.pub-year-col {
+  flex: 1;
+  min-width: 10px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.pub-year-col:hover .pub-year-stack {
+  opacity: 0.85;
+  outline: 1px solid #1a3b5d;
+}
+
+.pub-year-col.active .pub-year-stack {
+  outline: 2px solid #0b5ed7;
+}
+
+.pub-year-stack {
+  width: 100%;
+  max-width: 18px;
+  display: flex;
+  flex-direction: column-reverse;
+  border-radius: 2px 2px 0 0;
+  overflow: hidden;
+}
+
+.pub-seg-conference { background-color: #3b82f6; }
+.pub-seg-journal { background-color: #198754; }
+.pub-seg-workshop { background-color: #8b5cf6; }
+.pub-seg-preprint { background-color: #94a3b8; }
+
+.pub-year-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  color: #6c757d;
+  margin-top: 0.25rem;
+}
+
+.pub-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  font-size: 0.72rem;
+  color: #5c636a;
+  margin-top: 0.35rem;
+}
+
+.pub-legend-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  margin-right: 0.25rem;
+  vertical-align: middle;
+}
+
+.pub-stacked-bar {
+  display: flex;
+  height: 14px;
+  border-radius: 0.25rem;
+  overflow: hidden;
+  background-color: #e9ecef;
+  margin-bottom: 0.5rem;
+}
+
+.pub-core-Astar { background-color: #b45309; color: #fff; }
+.pub-core-A { background-color: #0b5ed7; color: #fff; }
+.pub-core-B { background-color: #6c757d; color: #fff; }
+.pub-core-other { background-color: #ced4da; color: #343a40; }
+
+.pub-core-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.pub-core-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  padding: 0.18rem 0.5rem;
+  border-radius: 0.25rem;
+  border: 1px solid #dee2e6;
+  background-color: #f8f9fa;
+  color: #343a40;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.pub-core-chip:hover,
+.pub-core-chip.active {
+  border-color: #0b5ed7;
+  background-color: #e7f1ff;
+  color: #0b5ed7;
+}
+
+.pub-core-badge {
+  display: inline-block;
+  font-size: 0.67rem;
+  font-weight: 700;
+  padding: 0.04rem 0.32rem;
+  border-radius: 0.2rem;
+  line-height: 1.3;
+}
+
+.pub-venues-section {
+  padding-top: 0.75rem;
+  border-top: 1px solid #eceff2;
+}
+
+.pub-venues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+  gap: 0.4rem;
+}
+
+.pub-venue-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid #e2e6ea;
+  border-radius: 0.3rem;
+  background-color: #f8f9fa;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.pub-venue-pill:hover {
+  border-color: #adb5bd;
+  background-color: #eef2f6;
+}
+
+.pub-venue-pill.active {
+  border-color: #0b5ed7;
+  background-color: #e7f1ff;
+}
+
+.pub-venue-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(13, 110, 253, 0.07);
+  pointer-events: none;
+}
+
+.pub-venue-pill.active .pub-venue-bar {
+  background-color: rgba(13, 110, 253, 0.15);
+}
+
+.pub-venue-name {
+  font-weight: 600;
+  color: #212529;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  z-index: 1;
+}
+
+.pub-venue-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.pub-venue-count {
+  font-weight: 700;
+  color: #1a3b5d;
+  font-size: 0.78rem;
+}
+
+.pub-active-filter-bar {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #e7f1ff;
+  border: 1px solid #b6d4fe;
+  color: #084298;
+  border-radius: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.pub-active-filter-bar.show {
+  display: flex;
+}
